@@ -1,0 +1,7 @@
+*.db
+spikes/
+tests/
+bench/
+.env
+__pycache__/
+*.egg-info/

@@ -1,0 +1,50 @@
+{"id": 1, "text": "patil kirana la aath atta pathva", "shop": "patil kirana", "item": "atta", "expected": {"retailer_id": "R004", "sku_id": "S003", "qty": 8}, "has_correction": false}
+{"id": 2, "text": "साई किराणा mith paanch nahi teen", "shop": "साई किराणा", "item": "mith", "expected": {"retailer_id": "R001", "sku_id": "S006", "qty": 3}, "has_correction": true}
+{"id": 3, "text": "Sai Kirana la paanch mith pathva", "shop": "Sai Kirana", "item": "mith", "expected": {"retailer_id": "R001", "sku_id": "S006", "qty": 5}, "has_correction": false}
+{"id": 4, "text": "joshi provision la teen tel pathva", "shop": "joshi provision", "item": "tel", "expected": {"retailer_id": "R005", "sku_id": "S005", "qty": 3}, "has_correction": false}
+{"id": 5, "text": "sai departmental tel das nahi do", "shop": "sai departmental", "item": "tel", "expected": {"retailer_id": "R002", "sku_id": "S005", "qty": 2}, "has_correction": true}
+{"id": 6, "text": "साई किराणा पीठ saat nahi do", "shop": "साई किराणा", "item": "पीठ", "expected": {"retailer_id": "R001", "sku_id": "S003", "qty": 2}, "has_correction": true}
+{"id": 7, "text": "joshi provision glucose biscuit do nahi paanch", "shop": "joshi provision", "item": "glucose biscuit", "expected": {"retailer_id": "R005", "sku_id": "S001", "qty": 5}, "has_correction": true}
+{"id": 8, "text": "sai kiraana chai patti teen nahi aath", "shop": "sai kiraana", "item": "chai patti", "expected": {"retailer_id": "R001", "sku_id": "S004", "qty": 8}, "has_correction": true}
+{"id": 9, "text": "साई किराणा la मीठ saat... nahi nahi saha peti", "shop": "साई किराणा", "item": "मीठ", "expected": {"retailer_id": "R001", "sku_id": "S006", "qty": 6}, "has_correction": true}
+{"id": 10, "text": "sai kiraana la paanch biskit pathva", "shop": "sai kiraana", "item": "biskit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 5}, "has_correction": false}
+{"id": 11, "text": "sai departmental la teen साखर pathva", "shop": "sai departmental", "item": "साखर", "expected": {"retailer_id": "R002", "sku_id": "S007", "qty": 3}, "has_correction": false}
+{"id": 12, "text": "ganesh general: तेल aath box", "shop": "ganesh general", "item": "तेल", "expected": {"retailer_id": "R003", "sku_id": "S005", "qty": 8}, "has_correction": false}
+{"id": 13, "text": "gaikwad super mart: मीठ das box", "shop": "gaikwad super mart", "item": "मीठ", "expected": {"retailer_id": "R006", "sku_id": "S006", "qty": 10}, "has_correction": false}
+{"id": 14, "text": "ganesh general ke liye chaar chini chahiye", "shop": "ganesh general", "item": "chini", "expected": {"retailer_id": "R003", "sku_id": "S007", "qty": 4}, "has_correction": false}
+{"id": 15, "text": "arre साई किराणा cha order, मीठ saha, hmm saha box", "shop": "साई किराणा", "item": "मीठ", "expected": {"retailer_id": "R001", "sku_id": "S006", "qty": 6}, "has_correction": false}
+{"id": 16, "text": "patil kirana साखर chaar nahi das", "shop": "patil kirana", "item": "साखर", "expected": {"retailer_id": "R004", "sku_id": "S007", "qty": 10}, "has_correction": true}
+{"id": 17, "text": "साई किराणा: biskit aath box", "shop": "साई किराणा", "item": "biskit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 8}, "has_correction": false}
+{"id": 18, "text": "sai kiraana la तेल do... nahi nahi aath peti", "shop": "sai kiraana", "item": "तेल", "expected": {"retailer_id": "R001", "sku_id": "S005", "qty": 8}, "has_correction": true}
+{"id": 19, "text": "साई किराणा la chini chaar... nahi nahi saat peti", "shop": "साई किराणा", "item": "chini", "expected": {"retailer_id": "R001", "sku_id": "S007", "qty": 7}, "has_correction": true}
+{"id": 20, "text": "arre patil kirana cha order, मीठ das, hmm das box", "shop": "patil kirana", "item": "मीठ", "expected": {"retailer_id": "R004", "sku_id": "S006", "qty": 10}, "has_correction": false}
+{"id": 21, "text": "साई किराणा la biskit paanch... nahi nahi saha peti", "shop": "साई किराणा", "item": "biskit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 6}, "has_correction": true}
+{"id": 22, "text": "साई किराणा glucose biscuit aath nahi saha", "shop": "साई किराणा", "item": "glucose biscuit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 6}, "has_correction": true}
+{"id": 23, "text": "gaikwad super mart: chai patti aath box", "shop": "gaikwad super mart", "item": "chai patti", "expected": {"retailer_id": "R006", "sku_id": "S004", "qty": 8}, "has_correction": false}
+{"id": 24, "text": "Sai Kirana तेल teen nahi saat", "shop": "Sai Kirana", "item": "तेल", "expected": {"retailer_id": "R001", "sku_id": "S005", "qty": 7}, "has_correction": true}
+{"id": 25, "text": "साई किराणा: तेल do box", "shop": "साई किराणा", "item": "तेल", "expected": {"retailer_id": "R001", "sku_id": "S005", "qty": 2}, "has_correction": false}
+{"id": 26, "text": "arre sai kiraana cha order, साखर paanch, hmm paanch box", "shop": "sai kiraana", "item": "साखर", "expected": {"retailer_id": "R001", "sku_id": "S007", "qty": 5}, "has_correction": false}
+{"id": 27, "text": "arre gaikwad super mart cha order, biskit chaar, hmm chaar box", "shop": "gaikwad super mart", "item": "biskit", "expected": {"retailer_id": "R006", "sku_id": "S001", "qty": 4}, "has_correction": false}
+{"id": 28, "text": "arre sai departmental cha order, chai patti chaar, hmm chaar box", "shop": "sai departmental", "item": "chai patti", "expected": {"retailer_id": "R002", "sku_id": "S004", "qty": 4}, "has_correction": false}
+{"id": 29, "text": "sai departmental la chai patti chaar... nahi nahi aath peti", "shop": "sai departmental", "item": "chai patti", "expected": {"retailer_id": "R002", "sku_id": "S004", "qty": 8}, "has_correction": true}
+{"id": 30, "text": "joshi provision ke liye chaar पीठ chahiye", "shop": "joshi provision", "item": "पीठ", "expected": {"retailer_id": "R005", "sku_id": "S003", "qty": 4}, "has_correction": false}
+{"id": 31, "text": "arre sai kiraana cha order, पीठ paanch, hmm paanch box", "shop": "sai kiraana", "item": "पीठ", "expected": {"retailer_id": "R001", "sku_id": "S003", "qty": 5}, "has_correction": false}
+{"id": 32, "text": "sai kiraana ke liye saha chai patti chahiye", "shop": "sai kiraana", "item": "chai patti", "expected": {"retailer_id": "R001", "sku_id": "S004", "qty": 6}, "has_correction": false}
+{"id": 33, "text": "joshi provision mith saha nahi saat", "shop": "joshi provision", "item": "mith", "expected": {"retailer_id": "R005", "sku_id": "S006", "qty": 7}, "has_correction": true}
+{"id": 34, "text": "patil kirana la atta saha... nahi nahi do peti", "shop": "patil kirana", "item": "atta", "expected": {"retailer_id": "R004", "sku_id": "S003", "qty": 2}, "has_correction": true}
+{"id": 35, "text": "arre sai departmental cha order, tel aath, hmm aath box", "shop": "sai departmental", "item": "tel", "expected": {"retailer_id": "R002", "sku_id": "S005", "qty": 8}, "has_correction": false}
+{"id": 36, "text": "साई किराणा ke liye aath तेल chahiye", "shop": "साई किराणा", "item": "तेल", "expected": {"retailer_id": "R001", "sku_id": "S005", "qty": 8}, "has_correction": false}
+{"id": 37, "text": "साई किराणा la das पीठ pathva", "shop": "साई किराणा", "item": "पीठ", "expected": {"retailer_id": "R001", "sku_id": "S003", "qty": 10}, "has_correction": false}
+{"id": 38, "text": "patil kirana la do मीठ pathva", "shop": "patil kirana", "item": "मीठ", "expected": {"retailer_id": "R004", "sku_id": "S006", "qty": 2}, "has_correction": false}
+{"id": 39, "text": "sai kiraana mith paanch nahi teen", "shop": "sai kiraana", "item": "mith", "expected": {"retailer_id": "R001", "sku_id": "S006", "qty": 3}, "has_correction": true}
+{"id": 40, "text": "arre Sai Kirana cha order, biskit paanch, hmm paanch box", "shop": "Sai Kirana", "item": "biskit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 5}, "has_correction": false}
+{"id": 41, "text": "sai kiraana sakhar chaar nahi saha", "shop": "sai kiraana", "item": "sakhar", "expected": {"retailer_id": "R001", "sku_id": "S007", "qty": 6}, "has_correction": true}
+{"id": 42, "text": "arre patil kirana cha order, तेल teen, hmm teen box", "shop": "patil kirana", "item": "तेल", "expected": {"retailer_id": "R004", "sku_id": "S005", "qty": 3}, "has_correction": false}
+{"id": 43, "text": "gaikwad super mart la das तेल pathva", "shop": "gaikwad super mart", "item": "तेल", "expected": {"retailer_id": "R006", "sku_id": "S005", "qty": 10}, "has_correction": false}
+{"id": 44, "text": "sai kiraana: biskit saat box", "shop": "sai kiraana", "item": "biskit", "expected": {"retailer_id": "R001", "sku_id": "S001", "qty": 7}, "has_correction": false}
+{"id": 45, "text": "gaikwad super mart la chaar साखर pathva", "shop": "gaikwad super mart", "item": "साखर", "expected": {"retailer_id": "R006", "sku_id": "S007", "qty": 4}, "has_correction": false}
+{"id": 46, "text": "ganesh general la mith teen... nahi nahi saat peti", "shop": "ganesh general", "item": "mith", "expected": {"retailer_id": "R003", "sku_id": "S006", "qty": 7}, "has_correction": true}
+{"id": 47, "text": "sai departmental la saha glucose biscuit pathva", "shop": "sai departmental", "item": "glucose biscuit", "expected": {"retailer_id": "R002", "sku_id": "S001", "qty": 6}, "has_correction": false}
+{"id": 48, "text": "पाटील किराणा: mith saat box", "shop": "पाटील किराणा", "item": "mith", "expected": {"retailer_id": "R004", "sku_id": "S006", "qty": 7}, "has_correction": false}
+{"id": 49, "text": "ganesh general ke liye saat mith chahiye", "shop": "ganesh general", "item": "mith", "expected": {"retailer_id": "R003", "sku_id": "S006", "qty": 7}, "has_correction": false}
+{"id": 50, "text": "arre ganesh general cha order, chini paanch, hmm paanch box", "shop": "ganesh general", "item": "chini", "expected": {"retailer_id": "R003", "sku_id": "S007", "qty": 5}, "has_correction": false}
