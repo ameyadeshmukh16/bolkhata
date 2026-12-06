@@ -21,7 +21,7 @@ A field salesman speaks an order in Marathi, Hindi or English. Gemini Live handl
 - Tool-call and session budgets, a concurrent session cap, a shared access key on the deployed service. No raw audio is stored; transcripts go to the audit trail.
 
 ## What was measured (see `bench/RESULTS.md`, `bench/RESULTS_LIVE.md`)
-- 43 automated tests pass.
+- 44 automated tests pass.
 - Tool-level run of the 11 scenarios against the deployed service (`bench/tool_scenarios.py`): 11/11 pass, 0 invariant violations. This plays the model's part with fixed scripts, so it does not test Gemini behaviour.
 - Hero flow by voice on a phone (Marathi): credit breach, owner exception, owner approval from a second device, same transaction id resumed, one order written. Verified from the audit trail (TXN-7BEDC7D8).
 - Live benchmark, 10 synthetic Marathi utterances: 7/10 captured correctly, 0 wrong values captured, 3 safe stops, 2 invalid calls refused by the server and none executed, median first audio 1.2 s (p95 1.6 s) after end of speech.

@@ -4,7 +4,7 @@ either as ?key=... (first visit, which sets a cookie) or as the `bk` cookie. Thi
 to spend Gemini credits or reset the demo data."""
 import hmac
 from http.cookies import SimpleCookie
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, parse_qsl, urlencode
 
 
 class AccessKey:
@@ -29,6 +29,15 @@ class AccessKey:
             await send({"type": "http.response.start", "status": 401,
                         "headers": [(b"content-type", b"text/plain; charset=utf-8")]})
             return await send({"type": "http.response.body", "body": b"access key required: open the link with ?key=..."})
+        if query_ok and scope["type"] == "http" and scope.get("method") == "GET" and not scope["path"].startswith("/api"):
+            # Page visit with ?key=: set the cookie and redirect to the same URL without the key, so the key never
+            # stays in the address bar (screen recordings, screenshots, shared links).
+            rest = [(k, v) for k, v in parse_qsl(scope.get("query_string", b"").decode()) if k != "key"]
+            loc = scope["path"] + ("?" + urlencode(rest) if rest else "")
+            await send({"type": "http.response.start", "status": 302, "headers": [
+                (b"location", loc.encode()),
+                (b"set-cookie", f"bk={self.key}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400".encode())]})
+            return await send({"type": "http.response.body", "body": b""})
         if query_ok and not cookie_ok and scope["type"] == "http":
             async def send_with_cookie(msg):
                 if msg["type"] == "http.response.start":

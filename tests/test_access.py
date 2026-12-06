@@ -26,9 +26,20 @@ def test_key_required_for_http_and_sets_cookie(env):
     c = TestClient(make_app(env, "s3cret"), base_url="https://testserver")
     assert c.get("/x").status_code == 401
     assert c.get("/x?key=wrong").status_code == 401
-    r = c.get("/x?key=s3cret")
-    assert r.status_code == 200 and "bk=s3cret" in r.headers["set-cookie"]
+    r = c.get("/x?key=s3cret", follow_redirects=False)
+    assert r.status_code == 302 and r.headers["location"] == "/x"  # the key is stripped from the address bar
+    assert "bk=s3cret" in r.headers["set-cookie"]
     assert c.get("/x").status_code == 200  # cookie now carries it
+
+
+def test_redirect_keeps_other_params_and_leaves_api_alone(env):
+    app = make_app(env, "s3cret")
+    @app.get("/api/y")
+    def y(): return {"ok": True}
+    c = TestClient(app, base_url="https://testserver")
+    r = c.get("/x?lang=mr&key=s3cret", follow_redirects=False)
+    assert r.status_code == 302 and r.headers["location"] == "/x?lang=mr" and "key" not in r.headers["location"]
+    assert c.get("/api/y?key=s3cret").status_code == 200  # API clients are not redirected
 
 
 def test_websocket_refused_without_key_and_allowed_with_cookie(env):
